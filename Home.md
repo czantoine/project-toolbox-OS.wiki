@@ -78,11 +78,11 @@ We can check directory have been created :
 
 `cd /home/`
 
-`drwxr-xr-x  2 111patrick T            4096 Nov 15 15:40 patrick`
+`drwxr-xr-x  2 patrick T            4096 Nov 15 15:40 patrick`
 
-`drwxr-xr-x  2 111stan    Y            4096 Nov 15 15:40 stan`
+`drwxr-xr-x  2 stan    Y            4096 Nov 15 15:40 stan`
 
-`drwxr-xr-x  2 111test    T            4096 Nov 15 15:40 test`
+`drwxr-xr-x  2 test    T            4096 Nov 15 15:40 test`
 
 And the email have been send : 
 
