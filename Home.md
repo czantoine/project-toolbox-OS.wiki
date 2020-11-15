@@ -88,6 +88,8 @@ And the email have been send :
 
 ![](https://i.ibb.co/Mfc48DF/Capture-d-e-cran-2020-11-15-a-15-35-06.png)
 
+![](https://i.ibb.co/0DVyrT0/Capture-d-e-cran-2020-11-15-a-16-04-32.png)
+
 STEP 3 
 
 Create a new teacher, here we have two way
