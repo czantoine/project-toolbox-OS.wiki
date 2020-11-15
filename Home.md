@@ -88,7 +88,7 @@ And the email have been send :
 
 ![](https://i.ibb.co/Mfc48DF/Capture-d-e-cran-2020-11-15-a-15-35-06.png)
 
-![](https://i.ibb.co/0DVyrT0/Capture-d-e-cran-2020-11-15-a-16-04-32.png)
+![](https://i.ibb.co/dWysgZZ/Capture-d-e-cran-2020-11-15-a-16-05-37.png)
 
 STEP 3 
 
