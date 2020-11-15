@@ -9,6 +9,13 @@ All tests have been done on a new session without specific configuration
 
 ***
 
+We create student and teacher group automatically. Why ? Because it's more easy to send or manage all teacher or student. But you can create a new group for teacher or student.
+
+teacher_user teacher A
+student_user student A
+  
+***
+
 # STEP 1
 
 Copy or clone this project all file in your directory administrator.
@@ -64,7 +71,7 @@ T
 Set password for this student
 
 What is the new password
-tt
+pass
 
 ## Second way automatic with .csv
 
@@ -90,12 +97,28 @@ And the email have been send :
 
 ![](https://i.ibb.co/dWysgZZ/Capture-d-e-cran-2020-11-15-a-16-05-37.png)
 
-STEP 3 
+# STEP 3 
 
 Create a new teacher, here we have two way
 
+It's same thing that STEP 2
+
 ## First way is manually
 
+Enter 2
+
 ## Second way automatic with .csv
+
+Enter 4 and enjoy ! You can edit this file teacher.csv # username:email:group:password
+
+# STEP 4
+
+Create new semester automatic 
+Enter 5 and enjoy ! 
+Enter le group you want add all semester 
+
+Check directory into /home/patrick for example
+
+ ![](https://i.ibb.co/3cgY2zj/Capture-d-e-cran-2020-11-15-a-16-46-11.png)
 
 
