@@ -213,5 +213,5 @@ It's the same thing of STEP 9 but we used a grade_back.conf for the teacher and 
 
 From toolboxefrei's mailbox received a email.
 
-![](https://i.ibb.co/SN03Rmj/Capture-d-e-cran-2020-11-16-a-11-25-17.png)
+![](https://i.ibb.co/CMf7jLZ/Capture-d-e-cran-2020-11-16-a-11-35-39.png)
 
