@@ -163,16 +163,29 @@ This part is very important because if you have any problems with access denied,
 
 Enter 1
 
+You can check all user student. 
+
 ![](https://i.ibb.co/B6FvwjK/unknown.png)
+
+If you want check specific group
 
 ![](https://i.ibb.co/LPJV5z0/unknown.png)
 
+We have change directory S1 with a new owner
+
 ![](https://i.ibb.co/31f8R0t/unknown.png)
+
+You can do this for a specific file or directory. 
 
 Enter 4 
 
+Create a new group and associated him on the user like you want 
+
 ![](https://i.ibb.co/BVYkxgr/unknown.png)
+
+We check group with a new associated owner : 
 
 ![](https://i.ibb.co/NVzrYq5/unknown.png)
 
+If you press 3 it's same thing like 2 but with group associated. 
 
