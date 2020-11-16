@@ -151,5 +151,28 @@ Enter 7 and enjoy ! We use semester.csv
 
 ![](https://i.ibb.co/6HThBRz/unknown.png)
 
+# STEP 6
+
+Enter 8
+
+You can manage group and owner here. 
+
+![](https://i.ibb.co/V9ZyGWW/unknown.png)
+
+This part is very important because if you have any problems with access denied, you can manage and fix problem here.
+
+Enter 1
+
+![](https://i.ibb.co/B6FvwjK/unknown.png)
+
+![](https://i.ibb.co/LPJV5z0/unknown.png)
+
+![](https://i.ibb.co/31f8R0t/unknown.png)
+
+Enter 4 
+
+![](https://i.ibb.co/BVYkxgr/unknown.png)
+
+![](https://i.ibb.co/NVzrYq5/unknown.png)
 
 
