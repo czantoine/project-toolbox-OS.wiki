@@ -131,6 +131,10 @@ Check right apply for semester and other file under S1-S2
 
 # STEP 5
 
+Create a new semester directory for teacher, here we have two way
+
+## First way is manually
+
 Enter 6
 
 Teacher can access in new home and create a new semester of admin. 
@@ -140,6 +144,12 @@ Teacher can access in new home and create a new semester of admin.
 Check tree 
 
 ![](https://i.ibb.co/N9cT067/unknown.png)
+
+## Second way automatic with .csv
+
+Enter 7 and enjoy ! We use semester.csv
+
+![](https://i.ibb.co/6HThBRz/unknown.png)
 
 
 
