@@ -189,3 +189,27 @@ We check group with a new associated owner :
 
 If you press 3 it's same thing like 2 but with group associated. 
 
+# STEP 9 
+
+Enter 9
+
+You can set the time of running program like you want : 
+
+![](https://i.ibb.co/t3FJTDT/Capture-d-e-cran-2020-11-16-a-11-22-14.png)
+
+This program check all grade file for all student and compare the question_remark.txt of teacher.
+
+If we have a different file then the program copy a new question or remark's student in file teacher. Program send a email automatically at the teacher. 
+
+From toolboxefrei's mailbox
+
+![](https://i.ibb.co/SN03Rmj/Capture-d-e-cran-2020-11-16-a-11-25-17.png)
+
+# STEP 10 
+
+Enter 10 
+
+It's the same thing of STEP 9 but we used a grade_back.conf for the teacher and grade.conf for the student.The program conpare grade.info into course with grade.conf if a new grade have been added. The program check the email of student into .email and send him a email. 
+
+From toolboxefrei's mailbox received a email.
+
