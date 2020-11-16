@@ -111,6 +111,10 @@ Enter 2
 
 Enter 4 and enjoy ! You can edit this file teacher.csv # username:email:group:password
 
+Check new directory 
+
+![](https://i.ibb.co/WFXpb1z/unknown.png)
+
 # STEP 4
 
 Create new semester automatic 
@@ -119,6 +123,23 @@ Enter le group you want add all semester
 
 Check directory into /home/patrick for example
 
- ![](https://i.ibb.co/3cgY2zj/Capture-d-e-cran-2020-11-15-a-16-46-11.png)
+![](https://i.ibb.co/3cgY2zj/Capture-d-e-cran-2020-11-15-a-16-46-11.png)
+
+Check right apply for semester and other file under S1-S2
+
+![](https://i.ibb.co/VQkKXH9/unknown.png)
+
+# STEP 5
+
+Enter 6
+
+Teacher can access in new home and create a new semester of admin. 
+
+![](https://i.ibb.co/jWfjcRq/unknown.png)
+
+Check tree 
+
+![](https://i.ibb.co/N9cT067/unknown.png)
+
 
 
