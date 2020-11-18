@@ -147,6 +147,35 @@ Check into file progression.info
 
 ![](https://i.ibb.co/MPbL1vn/11.png)
 
+# STEP 6
+
+Enter 6 
+
+Enter 1 and show your progression 
+
+![](https://user-images.githubusercontent.com/18329109/97805926-4d54c400-1c59-11eb-8418-ca6c452dbe7b.png)
+
+Enter 2 and show your grade 
+
+![](https://i.ibb.co/93t2ySc/Capture-decran-2020-11-18-a-23-35-27.png)
+
+# STEP 7
+
+Enter 7
+
+![](https://i.ibb.co/2Wy19gP/image.png)
+
+# STEP 8
+
+Enter 8
+
+![](https://i.ibb.co/zF8qRGL/11.png)
+
+# STEP 9
+
+Enter 9
+
+![](https://i.ibb.co/z2YKVRK/22.png)
 
 
 
