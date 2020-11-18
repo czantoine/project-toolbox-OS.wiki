@@ -197,3 +197,11 @@ From toolboxefrei's mailbox received a email.
 
 ![](https://i.ibb.co/CMf7jLZ/Capture-d-e-cran-2020-11-16-a-11-35-39.png)
 
+# STEP 11 
+
+Enter 
+
+Send .tar for a other client. We used scp to send this files 
+
+![](https://i.ibb.co/mNNNrs3/Capture-d-e-cran-2020-11-18-a-23-50-54.png)
+
