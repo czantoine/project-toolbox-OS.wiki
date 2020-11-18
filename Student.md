@@ -103,7 +103,11 @@ You can add, edit and delete your semester. This program change directory and ch
 
 ![](https://i.ibb.co/5F094Rb/unknown.png)
 
+You can add or delete or change UE , TP , TD , DE , CE , CM.
+
 ![](https://i.ibb.co/BfDVsW0/unknown.png)
+
+This is architecture for semester_Sx.info 
 
 ![](https://i.ibb.co/DW8VF6h/unknown.png)
 
@@ -118,6 +122,8 @@ Enter 3
 You can associate a group for a course like TP / TD / CM / DE / CE or just for a file
 
 ![](https://i.ibb.co/pbrWxnf/unknown.png)
+
+Check new right 
 
 ![](https://i.ibb.co/WBR69MT/unknown.png)
 
@@ -163,11 +169,15 @@ Enter 2 and show your grade
 
 Enter 7
 
+You can write question into your course directory. A short copy like a notification well be send into the question_remark.conf for the teacher. 
+
 ![](https://i.ibb.co/2Wy19gP/image.png)
 
 # STEP 8
 
 Enter 8
+
+Send your file for your team mate
 
 ![](https://i.ibb.co/zF8qRGL/11.png)
 
@@ -175,7 +185,11 @@ Enter 8
 
 Enter 9
 
+Send a archive 
+
 ![](https://i.ibb.co/z2YKVRK/22.png)
 
+Check the file into the repo ARCHIVE for the teacher.
 
+![](https://i.ibb.co/VQJHzRf/unknown.png)
 
