@@ -16,76 +16,76 @@ Create new semester, this function could also be in admin.
 `1`
 
 `Enter semester number`
-`5`
+`7`
 
 `Enter Education Unit`
-`Langues`
+`Network`
 
 `Enter Coefficiant of this Education Unit`
-`4`
+`5`
 
 `How many modules do you want to add?`
 `2`
 
 `Enter Module name`
-`français`
+`os`
 
 
 `Enter Module name`
-`anglais`
+`srn`
 
 `Enter Coef of Module Unit`
 
 `Coef of 1 module is :`
-`2`
+`4`
 
 `Coef of 2 module is:`
-`3`
+`4`
 
 `Name of Teacher`
-`Perez`
+`Jay`
 
 `Email of Teacher`
-`vperez@efrei.fr`
-`Do you want add TP for the français ? TAP Y or N : y`
+`jay@efrei.fr`
+`Do you want add TP for the os ? TAP Y or N : y`
 
-`Do you want add TP for the anglais ? TAP Y or N : y`
-
-`Enter coef :`
-`2`
-
-`Enter coef :`
-`3`
-`Do you want add TD for the français ? TAP Y or N : y`
-
-`Do you want add TD for the anglais ? TAP Y or N : y`
+`Do you want add TP for the srn ? TAP Y or N : y`
 
 `Enter coef :`
 `2`
 
 `Enter coef :`
 `3`
-`Do you want add CM for the français ? TAP Y or N : y`
+`Do you want add TD for the os ? TAP Y or N : y`
 
-`Do you want add CM for the anglais ? TAP Y or N : y`
-
-`Enter coef :`
-`2`
-
-`Enter coef :`
-`3`
-`Do you want add DE for the français ? TAP Y or N : y`
-
-`Do you want add DE for the anglais ? TAP Y or N : y`
+`Do you want add TD for the srn ? TAP Y or N : y`
 
 `Enter coef :`
 `2`
 
 `Enter coef :`
 `3`
-`Do you want add CE for the français ? TAP Y or N : y`
+`Do you want add CM for the os ? TAP Y or N : y`
 
-`Do you want add CE for the anglais ? TAP Y or N : y`
+`Do you want add CM for the srn ? TAP Y or N : y`
+
+`Enter coef :`
+`2`
+
+`Enter coef :`
+`3`
+`Do you want add DE for the os ? TAP Y or N : y`
+
+`Do you want add DE for the srn ? TAP Y or N : y`
+
+`Enter coef :`
+`2`
+
+`Enter coef :`
+`3`
+`Do you want add CE for the os ? TAP Y or N : y`
+
+`Do you want add CE for the srn ? TAP Y or N : y`
 
 `Enter coef :`
 `2`
@@ -93,8 +93,17 @@ Create new semester, this function could also be in admin.
 `Enter coef :`
 `3`
 
-![](https://i.ibb.co/BqrqY52/unknown.png)
+![](https://i.ibb.co/fvdBz06/unknown.png)
 
+# STEP 2 
 
+Enter 2
+
+You can add, edit and delete your semester. This program change directory and change semester_Sx.info 
+
+![](https://i.ibb.co/5F094Rb/unknown.png)
+![](https://i.ibb.co/BfDVsW0/unknown.png)
+
+# STEP 3 
 
 
