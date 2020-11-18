@@ -102,8 +102,35 @@ Enter 2
 You can add, edit and delete your semester. This program change directory and change semester_Sx.info 
 
 ![](https://i.ibb.co/5F094Rb/unknown.png)
+
 ![](https://i.ibb.co/BfDVsW0/unknown.png)
 
+![](https://i.ibb.co/DW8VF6h/unknown.png)
+
 # STEP 3 
+
+Enter 3
+
+You can associate a group for a course like TP / TD / CM / DE / CE or just for a file
+
+![](https://i.ibb.co/pbrWxnf/unknown.png)
+
+![](https://i.ibb.co/WBR69MT/unknown.png)
+
+# STEP 4 
+
+Enter 4 
+
+You can add a new file into your course
+
+![](https://i.ibb.co/vsW8zqq/unknown.png)
+
+# STEP 5 
+
+Enter 5 
+
+
+
+
 
 
