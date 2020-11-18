@@ -107,6 +107,10 @@ You can add, edit and delete your semester. This program change directory and ch
 
 ![](https://i.ibb.co/DW8VF6h/unknown.png)
 
+We have semester.conf with all semester created. You can see all semester detail conf into semester_Sx.info
+
+![](https://i.ibb.co/KGDgjRm/22.png)
+
 # STEP 3 
 
 Enter 3
@@ -116,6 +120,10 @@ You can associate a group for a course like TP / TD / CM / DE / CE or just for a
 ![](https://i.ibb.co/pbrWxnf/unknown.png)
 
 ![](https://i.ibb.co/WBR69MT/unknown.png)
+
+You can check all changement by the student into rwx.conf
+
+![](https://i.ibb.co/Y8jSQn0/44.png)
 
 # STEP 4 
 
@@ -129,7 +137,15 @@ You can add a new file into your course
 
 Enter 5 
 
+Add a pourcentage of your work
 
+![](https://i.ibb.co/99zwnjz/unknown.png)
+
+Check into file progression.info
+
+![](https://i.ibb.co/P4qXYQj/55.png)
+
+![](https://i.ibb.co/MPbL1vn/11.png)
 
 
 
