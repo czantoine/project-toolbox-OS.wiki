@@ -6,7 +6,7 @@ Copy or clone this project all file in your directory administrator.
 
 You have access for all panel administration to manage everything
 
-![](https://i.ibb.co/8xp7kt7/Capture-d-e-cran-2020-11-15-a-14-31-53.png)
+![](https://i.ibb.co/P10s36W/Capture-d-e-cran-2020-11-19-a-00-31-09.png)
 
 Enter 11 for make good installation
 
