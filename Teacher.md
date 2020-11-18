@@ -18,6 +18,8 @@ Enter 2
 
 ![](https://i.ibb.co/vxPR21Q/unknown.png)
 
+Check for student grade have been had.
+
 ![](https://i.ibb.co/K63NbGk/zz.png)
 
 # STEP 3 
