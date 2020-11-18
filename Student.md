@@ -185,7 +185,7 @@ Send your file for your team mate
 
 Enter 9
 
-Send a archive 
+Send a archive of work at the teacher
 
 ![](https://i.ibb.co/z2YKVRK/22.png)
 
